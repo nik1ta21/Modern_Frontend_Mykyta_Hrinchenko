@@ -3,6 +3,7 @@ import { useIntl } from 'react-intl';
 import * as authorities from 'constants/authorities';
 import * as pages from 'constants/pages';
 import IconButton from 'components/IconButton/IconButton';
+import IconGames from 'components/icons/Games';
 import IconLockOpen from 'components/icons/LockOpen';
 import IconMenu from 'components/icons/Menu';
 import Link from 'components/Link';
@@ -21,6 +22,11 @@ const getClasses = createUseStyles((theme) => ({
 }));
 
 const menuItems = [
+  {
+    icon: <IconGames />,
+    link: `${pagesURLs[pages.gamesList]}`,
+    titleIntlId: `page.${pages.gamesList}`,
+  },
   {
     icon: <IconLockOpen />,
     link: `${pagesURLs[pages.secretPage]}`,
@@ -44,7 +50,8 @@ function LeftNavBar() {
   });
 
   const filteredItems = useMemo(
-    () => menuItems.filter(item => accessValidate(item.neededAuthorities)),
+    () => menuItems.filter(item => !item.neededAuthorities
+      || accessValidate(item.neededAuthorities)),
     [accessValidate],
   );
 
@@ -74,6 +81,7 @@ function LeftNavBar() {
         <div className={classes.menuHeaderSpace} />
         {filteredItems.map(menuItem => (
           <Link
+            key={menuItem.link}
             onClick={onClose}
             to={{
               pathname: menuItem.link,

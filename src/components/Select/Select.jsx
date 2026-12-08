@@ -14,9 +14,11 @@ const sizes = {
 const Select = ({
   disabled = false,
   disableUnderline = false,
+  displayEmpty = false,
   children,
   fullHeight = true,
   fullWidth = false,
+  isError = false,
   multiple = false,
   onChange,
   renderValue,
@@ -28,6 +30,8 @@ const Select = ({
     <SelectMui
       disabled={disabled}
       disableUnderline={disableUnderline}
+      displayEmpty={displayEmpty}
+      error={isError}
       fullWidth={fullWidth}
       MenuProps={{
         PaperProps: {
