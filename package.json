@@ -42,5 +42,11 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "typescript": "^4.9.5"
+  },
+  "devDependencies": {
+    "http-proxy-middleware": "^2.0.12"
   }
 }
