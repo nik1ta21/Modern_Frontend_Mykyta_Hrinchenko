@@ -12,6 +12,8 @@ import { addAxiosInterceptors } from 'misc/requests';
 import * as pages from 'constants/pages';
 import AuthoritiesProvider from 'misc/providers/AuthoritiesProvider';
 import DefaultPage from 'pageProviders/Default';
+import GameDetailsPage from 'pageProviders/GameDetails';
+import GamesPage from 'pageProviders/Games';
 import Loading from 'components/Loading';
 import LoginPage from 'pageProviders/Login';
 import PageContainer from 'pageProviders/components/PageContainer';
@@ -74,6 +76,14 @@ function App() {
                     <Route
                       element={<DefaultPage />}
                       path={`${pageURLs[pages.defaultPage]}`}
+                    />
+                    <Route
+                      element={<GamesPage />}
+                      path={`${pageURLs[pages.gamesList]}`}
+                    />
+                    <Route
+                      element={<GameDetailsPage />}
+                      path={`${pageURLs[pages.gameDetails]}/:id`}
                     />
                     <Route
                       element={<SecretPage />}

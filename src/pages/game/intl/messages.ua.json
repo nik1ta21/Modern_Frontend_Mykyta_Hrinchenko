@@ -1,0 +1,19 @@
+{
+  "back": "Назад",
+  "cancel": "Скасувати",
+  "create": "Створити",
+  "create.success": "Гру створено",
+  "createTitle": "Нова гра",
+  "edit": "Редагувати",
+  "error.load": "Не вдалося завантажити гру",
+  "error.save": "Не вдалося зберегти гру. Спробуйте пізніше.",
+  "field.developer": "Розробник",
+  "field.genre": "Жанр",
+  "field.title": "Назва",
+  "field.yearReleased": "Рік випуску",
+  "save": "Зберегти",
+  "save.success": "Зміни збережено",
+  "validation.maxLength": "Максимум {max} символів",
+  "validation.required": "Обов'язкове поле",
+  "validation.year": "Введіть рік від {min} до {max}"
+}

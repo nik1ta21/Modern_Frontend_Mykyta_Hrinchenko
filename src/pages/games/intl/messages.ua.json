@@ -1,0 +1,22 @@
+{
+  "add": "Додати гру",
+  "cancel": "Скасувати",
+  "delete": "Видалити",
+  "delete.error": "Не вдалося видалити гру. Спробуйте пізніше.",
+  "delete.question": "Видалити гру «{title}»? Цю дію не можна скасувати.",
+  "delete.success": "Гру «{title}» видалено",
+  "delete.title": "Видалення гри",
+  "error.load": "Не вдалося завантажити ігри. Перевірте, що бекенд запущений.",
+  "filter": "Фільтр",
+  "filter.all": "Усі",
+  "filter.apply": "Застосувати",
+  "filter.developer": "Розробник",
+  "filter.reset": "Скинути",
+  "filter.title": "Назва починається з",
+  "filter.year": "Рік випуску",
+  "filter.yearError": "Введіть рік від {min} до {max}",
+  "noData": "Ігор не знайдено",
+  "pageSize": "На сторінці:",
+  "title": "Ігри",
+  "total": "Знайдено: {count}"
+}

@@ -1,0 +1,22 @@
+{
+  "add": "Add game",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "delete.error": "Failed to delete the game. Please try again later.",
+  "delete.question": "Delete the game \"{title}\"? This action cannot be undone.",
+  "delete.success": "The game \"{title}\" was deleted",
+  "delete.title": "Delete game",
+  "error.load": "Failed to load games. Check that the backend is running.",
+  "filter": "Filter",
+  "filter.all": "All",
+  "filter.apply": "Apply",
+  "filter.developer": "Developer",
+  "filter.reset": "Reset",
+  "filter.title": "Title starts with",
+  "filter.year": "Release year",
+  "filter.yearError": "Enter a year from {min} to {max}",
+  "noData": "No games found",
+  "pageSize": "Per page:",
+  "title": "Games",
+  "total": "Found: {count}"
+}

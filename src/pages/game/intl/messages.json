@@ -1,0 +1,19 @@
+{
+  "back": "Back",
+  "cancel": "Cancel",
+  "create": "Create",
+  "create.success": "The game was created",
+  "createTitle": "New game",
+  "edit": "Edit",
+  "error.load": "Failed to load the game",
+  "error.save": "Failed to save the game. Please try again later.",
+  "field.developer": "Developer",
+  "field.genre": "Genre",
+  "field.title": "Title",
+  "field.yearReleased": "Release year",
+  "save": "Save",
+  "save.success": "The game was saved",
+  "validation.maxLength": "Maximum {max} characters",
+  "validation.required": "Required field",
+  "validation.year": "Enter a year from {min} to {max}"
+}
